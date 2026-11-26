@@ -1,0 +1,44 @@
+/* ===== Round 7: spacing, settings, mobile header, account page, coupon spacing ===== */
+main[data-view]{padding-top:calc(var(--rk-hdr,76px) + var(--s2))!important;padding-bottom:var(--s6)!important;min-height:0!important}
+body[data-rk-view=home] main[data-view=home]{padding-bottom:0!important}
+.rk-wrap{padding-top:var(--s4);padding-bottom:var(--s5)}
+main[data-view]>.rk-backbar+div,main[data-view]>div:first-child:not(.rk-backbar){padding-top:var(--s4)!important}
+main[data-view=home]>div,main[data-view=home] .max-w-7xl{padding-bottom:0!important}
+main[data-view=home] .max-w-7xl{padding-top:var(--s4)!important}
+[data-view=home] section:last-of-type,#rk-awards{margin-bottom:0!important}
+.rk-aw-track{padding-bottom:var(--s1)}
+footer{margin-top:var(--s6)!important}
+body[data-rk-view=home] footer{margin-top:var(--s5)!important}
+#rk-settings-root{max-width:720px;margin:0 auto}
+#rk-settings-root>h1{margin:0 0 var(--s5)}
+.rk-set{max-width:none;gap:var(--s4)}
+.rk-set .rk-panel{padding:var(--s5)}
+.rk-set h2{font-size:var(--f-lg);font-weight:700;color:rgb(var(--c-navy));margin:0 0 var(--s2)}
+.rk-set-row{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);padding:var(--s3) 0}
+.rk-set-row>div:first-child{min-width:0;flex:1}
+.rk-set-row b{font-size:var(--f-md);font-weight:600}.rk-set-row small{display:block;margin-top:2px;font-size:var(--f-sm)}
+.rk-set-row .rk-btn{min-height:44px;min-width:112px;flex-shrink:0}
+.rk-set-row .rk-switch{flex-shrink:0}
+@media(max-width:640px){
+  .rk-logo{padding:8px 12px}
+  .rk-logo .rk-logo-d{display:block!important;height:20px;width:auto}
+  .rk-logo .rk-logo-m{display:none!important}
+  .rk-hdr-in{gap:6px 4px}
+  .rk-loc{flex:1 1 0;min-width:64px;max-width:150px;height:38px;padding:0 10px 0 8px;font-size:13px;gap:4px;margin-left:4px}
+  .rk-loc #rk-city-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .rk-loc .material-symbols-outlined{font-size:18px;width:18px;flex-shrink:0}
+  .rk-loc .material-symbols-outlined:last-child{display:none}
+  .rk-hdr-in>a.rk-ic[aria-label="Cart"]{margin-left:auto}
+  .rk-ic{width:44px;height:44px}
+}
+@media(max-width:420px){.rk-acct-chev{display:none}.rk-acct-btn{padding:0 5px;min-width:44px;justify-content:center}}
+@media(max-width:767px){
+  main[data-view=dashboard] .rk-wrap{padding-left:var(--s4);padding-right:var(--s4)}
+  .rk-dash{width:100%;max-width:100%;box-sizing:border-box;overflow-x:clip;overflow-wrap:anywhere}
+  .rk-dash *,.rk-dash *::before,.rk-dash *::after{box-sizing:border-box}
+  .rk-dash>*{width:100%;min-width:0;margin-left:0;margin-right:0}
+  .rk-dash .rk-dh,.rk-dash .rk-dsec,.rk-dash #saved-addresses,.rk-dash .rk-alert{padding:var(--s4)!important}
+}
+#offers-container>*>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:12px!important}
+.rk-cp-main>div:first-child{gap:12px!important;row-gap:8px!important}
+#coupon-active-box .gap-2{gap:12px!important;row-gap:8px!important}
